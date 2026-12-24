@@ -28,7 +28,7 @@
   </a>
 </p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Open+to+collaboration;Constant+learning&font=Fira%20Code&center=true&width=440&height=45&color=644097&vCenter=true&pause=1000&size=30&weight=900)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Sanity+can+buy+security+but+it+can't+buy+dreams&font=Fira%20Code&center=true&width=1000&height=200&color=644097&vCenter=true&pause=1000&size=30&weight=900)](https://git.io/typing-svg)
 
 </div>
 
@@ -36,8 +36,8 @@
 
 ## About me
 
-- Currently working on **Electronics**
-- Learning **low level programming and electronics**  
+- Currently working on **[**Waitify**](https://github.com/StevenYAMBOS/waitify-api)**
+- Learning **DSA and System Design**  
 - Looking to collaborate on **open-source projects**  
 - Fun fact: **shortcuts guru** 
 - Reach me at: **stevenyambos@gmail.com**
@@ -52,7 +52,8 @@ Here are the technologies I work with daily to create efficient, scalable, and u
 
 <p>
   <img align="center" alt="Csharp logo" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />
-  <img align="center" alt="C logo" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" />
+  <img align="center" alt="Javascript logo" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+  <img align="center" alt="Typescript logo" width="40px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
 </p>
 
 ### Environments
@@ -106,12 +107,12 @@ Here are the technologies I work with daily to create efficient, scalable, and u
 ## Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=stevenyambos&show_icons=true&theme=material-palenight&include_all_commits=true&count_private=true&"/>
-  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=stevenyambos&layout=compact&langs_count=7&theme=material-palenight"/>
+  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=stevenyambos&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true&"/>
+  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=stevenyambos&layout=compact&langs_count=7&theme=midnight-purple"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats-teal-theta.vercel.app/?user=stevenyambos&theme=material-palenight" alt="Steven's GitHub streak"/>
+  <img src="https://github-readme-streak-stats-teal-theta.vercel.app/?user=stevenyambos&theme=modern-lilac2" alt="Steven's GitHub streak"/>
 </div>
 
 ---
